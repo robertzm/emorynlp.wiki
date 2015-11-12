@@ -30,7 +30,7 @@ learning rate: 0.02, l1: 1.0E-6, bias: 0<br>
 |F1  |92.57%|92.52%|92.55%|92.53%|
 
 ### Ambiguity Class<br>
-Employing the dictionary from Jinho derived from DBPedia, ambiguity class was assigned to each token, leading to an improvement of the accuracy by about 0.5%.<br>
+Employing the dictionary from Jinho derived from DBPedia, ambiguity class was assigned to each token, leading to an improvement of the accuracy by about 0.5%, with final develop result 93.27% and test result 89.77%.<br>
 
 ### Chunk Validation<br>
 Chunk Validation didn't help, instead it decrease the accuracy.<br>
