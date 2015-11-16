@@ -10,4 +10,6 @@ hostess, wife, queen, landlady, lady, woman, nun, princess, stewardess, waitress
 
 ## 
 
-## 
+## Sources:
+
+EnglishClub: https://www.englishclub.com/vocabulary/male-female.htm
